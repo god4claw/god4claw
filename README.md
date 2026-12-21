@@ -17,7 +17,7 @@ html, css, js
 webview2
 msvc, authenticode
 
-## goals
+## goal ↓ 
 
 ![goals](https://raw.githubusercontent.com/god4claw/god4claw/main/i-m-so-rich-guy-shuffling-money-jm5g5z354oem5fzy.gif)
 
