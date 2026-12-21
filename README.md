@@ -1,23 +1,20 @@
-# god4claw
+# Solo developer
 
-I work solo. Server, site, client, installer.
+I take software products from an idea to a working release — alone, from first line to production.
 
-## scope
+## What I do
 
-rust server. access, licenses, billing, mail, admin.
-react and typescript site. english, russian, chinese. landing, install, billing. live client interface in the hero, not a screenshot.
-client: window and panel. installer, signing, update rollback.
-cross-platform production: windows, macos, linux.
+- **Backend** — architecture, APIs, data, integrations
+- **Interfaces** — web and desktop
+- **Delivery** — from prototype to release and updates
+- **Ownership** — one person responsible for the whole result
 
-## stack
+No handoffs, no waiting on another team. I design, build and ship.
 
-rust, tokio, axum, sqlx, postgresql, rustls
-react 19, typescript, vite, tailwind
-html, css, js
-webview2
-msvc, authenticode
+## How I work
 
-## goal ↓ 
+Working products over pretty mockups. If something is shown as working, it actually works.
 
-![goals](https://raw.githubusercontent.com/god4claw/god4claw/main/i-m-so-rich-guy-shuffling-money-jm5g5z354oem5fzy.gif)
+## Goal
 
+<img src="goal.gif" width="480" alt="ye baby im so rich">
