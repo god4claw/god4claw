@@ -15,6 +15,8 @@ No handoffs, no waiting on another team. I design, build and ship.
 
 Working products over pretty mockups. If something is shown as working, it actually works.
 
-## Goal
+## goal ↓
 
-<img src="goal.gif" width="480" alt="ye baby im so rich">
+<p align="center">
+  <img src="i-m-so-rich-guy-shuffling-money-jm5g5z354oem5fzy.gif" width="480" alt="ye baby im so rich">
+</p>
